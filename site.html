@@ -1101,7 +1101,7 @@ body{height:100vh;height:100lvh;padding-top:env(safe-area-inset-top);padding-lef
 &lt;/head&gt;&lt;body&gt;&lt;div id=&quot;site-preloader&quot; style=&quot;display:none;position:fixed;inset:0;z-index:99999;background:#000;&quot;&gt;&lt;div id=&quot;preload-status&quot; style=&quot;color:#fff;padding:10px;font-family:monospace;font-size:13px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;
 
 &lt;script&gt;
-  window.CONTENT_API = &#x27;https://cdn.jsdelivr.net/gh/learningapi/mathassignments@main&#x27;;
+  window.CONTENT_API = &#x27;https://cdn.jsdelivr.net/gh/canvas-cdn-source/mathassignments@main&#x27;;
 &lt;/script&gt;
 
 &lt;script&gt;
@@ -1139,7 +1139,7 @@ function fetchItems() {
     window.__delayedItemsPromise = new Promise(function(resolve) {
       setTimeout(resolve, 3000);
     }).then(function() {
-      var cdn = &#x27;https://cdn.jsdelivr.net/gh/learningapi/mathassignments@main/math.json&#x27;;
+      var cdn = &#x27;https://cdn.jsdelivr.net/gh/canvas-cdn-source/mathassignments@main/math.json&#x27;;
       return fetch(cdn, { cache: &#x27;no-store&#x27; })
         .then(function(r) { if (!r.ok) throw new Error(&#x27;CDN error &#x27; + r.status); return r.json(); })
         .catch(function(err) {
@@ -1552,7 +1552,7 @@ function fetchItems() {
 
   function loadIntoIframe(url) {
     var iframe = document.getElementById(&#x27;vw-iframe&#x27;);
-    var jsonBase = window.BASE_URL || &#x27;https://cdn.jsdelivr.net/gh/learningapi/mathassignments@main&#x27;;
+    var jsonBase = window.BASE_URL || &#x27;https://cdn.jsdelivr.net/gh/canvas-cdn-source/mathassignments@main&#x27;;
 
     var needsFetch = url.indexOf(jsonBase) === 0 || /ngrok/i.test(url);
     // gitdelivr / cloudinary still fetched for CORS but no base tag injected
@@ -2512,7 +2512,7 @@ function fetchItems() {
   })();
 
   // ── JSON CDN base URL (exposed globally for loadIntoIframe) ──────────────
-  var BASE_URL = window.BASE_URL = &#x27;https://cdn.jsdelivr.net/gh/learningapi/mathassignments@main&#x27;;
+  var BASE_URL = window.BASE_URL = &#x27;https://cdn.jsdelivr.net/gh/canvas-cdn-source/mathassignments@main&#x27;;
 
   fetchItems()
     .then(function(items) {
