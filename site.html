@@ -1443,9 +1443,9 @@ function fetchItems() {
  style=&quot;width:60px;height:32px;border-radius:99px;background:var(--card-bg);border:2px solid var(--border-dim);position:relative;cursor:pointer;flex-shrink:0;transition:background 0.35s,border-color 0.35s,box-shadow 0.35s;outline:none;&quot;&gt;&lt;div id=&quot;christmas-thumb&quot;
  style=&quot;position:absolute;top:50%;left:3px;width:22px;height:22px;border-radius:50%;background:#64748b;box-shadow:0 1px 4px rgba(0,0,0,0.5);transform:translateY(-50%);transition:transform 0.35s,background 0.35s,box-shadow 0.35s;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;span id=&quot;christmas-toggle-label&quot; style=&quot;font-size:14px;font-weight:600;color:var(--text-dim);min-width:24px;&quot;&gt;off&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;logo style&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;swap the logo image for plain white text.&lt;/div&gt;&lt;div class=&quot;vanta-toggle-row&quot;&gt;&lt;div id=&quot;logo-toggle&quot; onclick=&quot;logoToggle()&quot; role=&quot;switch&quot; aria-checked=&quot;false&quot; tabindex=&quot;0&quot;&gt;&lt;div id=&quot;logo-thumb&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;span id=&quot;logo-toggle-label&quot;&gt;image&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;liquid glass&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;applies a frosted glass blur to all buttons and cards across the whole site.&lt;/div&gt;&lt;div class=&quot;vanta-toggle-row&quot;&gt;&lt;div id=&quot;lg-toggle&quot; onclick=&quot;liquidGlassToggle()&quot; role=&quot;switch&quot; aria-checked=&quot;false&quot; tabindex=&quot;0&quot;
  style=&quot;width:60px;height:32px;border-radius:99px;background:var(--card-bg);border:2px solid var(--border-dim);position:relative;cursor:pointer;flex-shrink:0;transition:background 0.35s cubic-bezier(0.4,0,0.2,1),border-color 0.35s cubic-bezier(0.4,0,0.2,1),box-shadow 0.35s cubic-bezier(0.4,0,0.2,1);outline:none;&quot;&gt;&lt;div id=&quot;lg-thumb&quot;
- style=&quot;position:absolute;top:50%;left:3px;width:22px;height:22px;border-radius:50%;background:#64748b;box-shadow:0 1px 4px rgba(0,0,0,0.5);transform:translateY(-50%);transition:transform 0.35s cubic-bezier(0.34,1.56,0.64,1),background 0.35s,box-shadow 0.35s;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;span id=&quot;lg-toggle-label&quot; style=&quot;font-size:14px;font-weight:600;color:var(--text-dim);transition:color 0.3s;min-width:24px;&quot;&gt;off&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;disable tabs&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;turns off the tab sidebar so games open one at a time. changing this reloads the site and closes open games.&lt;/div&gt;&lt;div class=&quot;vanta-toggle-row&quot;&gt;&lt;div id=&quot;tabs-toggle&quot; onclick=&quot;tabsToggle()&quot; role=&quot;switch&quot; aria-label=&quot;disable tabs&quot; aria-checked=&quot;false&quot; tabindex=&quot;0&quot;&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;span id=&quot;tabs-toggle-label&quot;&gt;off&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;sleep old tabs&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;keeps only your most recent game loaded to cut lag. sleeping games reload when clicked and may lose unsaved progress.&lt;/div&gt;&lt;div class=&quot;vanta-toggle-row&quot;&gt;&lt;div id=&quot;sleep-toggle&quot; onclick=&quot;sleepToggle()&quot; role=&quot;switch&quot; aria-label=&quot;sleep old tabs&quot; aria-checked=&quot;false&quot; tabindex=&quot;0&quot;&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;span id=&quot;sleep-toggle-label&quot;&gt;off&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;disable ads&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;stops the site&#x27;s ad scripts from loading. changing this reloads the site and closes open games.&lt;/div&gt;&lt;div class=&quot;vanta-toggle-row&quot;&gt;&lt;div id=&quot;ads-toggle&quot; onclick=&quot;adsToggle()&quot; role=&quot;switch&quot; aria-label=&quot;disable ads&quot; aria-checked=&quot;false&quot; tabindex=&quot;0&quot;&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;span id=&quot;ads-toggle-label&quot;&gt;off&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;recently added badge&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;marks games added in the last 14 days.&lt;/div&gt;&lt;div class=&quot;vanta-toggle-row&quot;&gt;&lt;div id=&quot;new-toggle&quot; onclick=&quot;newBadgeToggle()&quot; role=&quot;switch&quot; aria-label=&quot;recently added badge&quot; aria-checked=&quot;true&quot; tabindex=&quot;0&quot;&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;span id=&quot;new-toggle-label&quot;&gt;on&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;random game button&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;shows the random game card before the other games.&lt;/div&gt;&lt;div class=&quot;vanta-toggle-row&quot;&gt;&lt;div id=&quot;random-toggle&quot; onclick=&quot;randomToggle()&quot; role=&quot;switch&quot; aria-label=&quot;random game button&quot; aria-checked=&quot;true&quot; tabindex=&quot;0&quot;&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;span id=&quot;random-toggle-label&quot;&gt;on&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;panic key&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;panic key press that key to change tab instantly.&lt;/div&gt;&lt;input type=&quot;url&quot; id=&quot;panic-key-destination&quot; placeholder=&quot;https://www.google.com&quot; value=&quot;https://www.google.com&quot; style=&quot;width:100%;box-sizing:border-box;padding:10px 14px;background:var(--card-bg);border:2px solid var(--border-dim);border-radius:10px;color:#fff;font-family:&#x27;Fredoka&#x27;,sans-serif;font-size:15px;outline:none;&quot;&gt;&lt;div id=&quot;panic-key-display&quot;&gt;&lt;span id=&quot;panic-key-badge&quot;&gt;—&lt;/span&gt;&lt;button id=&quot;panic-key-btn&quot; onclick=&quot;panicKeyListen()&quot;&gt;Set Key&lt;/button&gt;&lt;button id=&quot;panic-key-clear&quot; onclick=&quot;panicKeyClear()&quot;&gt;Clear&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;change page title&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;tab cloak essentially. change page title name&lt;/div&gt;&lt;input type=&quot;text&quot; id=&quot;page-title-input&quot; placeholder=&quot;e.g. Google Classroom&quot; maxlength=&quot;120&quot;&gt;&lt;button id=&quot;page-title-save&quot; onclick=&quot;pageTitleSave()&quot;&gt;Apply Title&lt;/button&gt;&lt;div id=&quot;page-title-feedback&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;open in blank&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;opens site in about blank :3&lt;/div&gt;&lt;button id=&quot;open-about-blank-btn&quot; onclick=&quot;openCurrentPageInBlank()&quot;&gt;Open Page&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;use counting&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;track and display how many times each item has been useed. turn off to hide all use counts and stop recording uses.&lt;/div&gt;&lt;div class=&quot;vanta-toggle-row&quot;&gt;&lt;div id=&quot;use-count-toggle&quot; onclick=&quot;useCountingToggle()&quot; role=&quot;switch&quot; aria-checked=&quot;true&quot; tabindex=&quot;0&quot;
+ style=&quot;position:absolute;top:50%;left:3px;width:22px;height:22px;border-radius:50%;background:#64748b;box-shadow:0 1px 4px rgba(0,0,0,0.5);transform:translateY(-50%);transition:transform 0.35s cubic-bezier(0.34,1.56,0.64,1),background 0.35s,box-shadow 0.35s;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;span id=&quot;lg-toggle-label&quot; style=&quot;font-size:14px;font-weight:600;color:var(--text-dim);transition:color 0.3s;min-width:24px;&quot;&gt;off&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;disable tabs&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;turns off the tab sidebar so games open one at a time. changing this reloads the site and closes open games.&lt;/div&gt;&lt;div class=&quot;vanta-toggle-row&quot;&gt;&lt;div id=&quot;tabs-toggle&quot; onclick=&quot;tabsToggle()&quot; role=&quot;switch&quot; aria-label=&quot;disable tabs&quot; aria-checked=&quot;false&quot; tabindex=&quot;0&quot;&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;span id=&quot;tabs-toggle-label&quot;&gt;off&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;keep sidebar small&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;hides the expand button and keeps the tab sidebar collapsed.&lt;/div&gt;&lt;div class=&quot;vanta-toggle-row&quot;&gt;&lt;div id=&quot;small-toggle&quot; onclick=&quot;smallToggle()&quot; role=&quot;switch&quot; aria-label=&quot;keep sidebar small&quot; aria-checked=&quot;false&quot; tabindex=&quot;0&quot;&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;span id=&quot;small-toggle-label&quot;&gt;off&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;sleep old tabs&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;keeps only your most recent game loaded to cut lag. sleeping games reload when clicked and may lose unsaved progress.&lt;/div&gt;&lt;div class=&quot;vanta-toggle-row&quot;&gt;&lt;div id=&quot;sleep-toggle&quot; onclick=&quot;sleepToggle()&quot; role=&quot;switch&quot; aria-label=&quot;sleep old tabs&quot; aria-checked=&quot;false&quot; tabindex=&quot;0&quot;&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;span id=&quot;sleep-toggle-label&quot;&gt;off&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;disable ads&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;stops the site&#x27;s ad scripts from loading. changing this reloads the site and closes open games.&lt;/div&gt;&lt;div class=&quot;vanta-toggle-row&quot;&gt;&lt;div id=&quot;ads-toggle&quot; onclick=&quot;adsToggle()&quot; role=&quot;switch&quot; aria-label=&quot;disable ads&quot; aria-checked=&quot;false&quot; tabindex=&quot;0&quot;&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;span id=&quot;ads-toggle-label&quot;&gt;off&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;recently added badge&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;marks games added in the last 14 days.&lt;/div&gt;&lt;div class=&quot;vanta-toggle-row&quot;&gt;&lt;div id=&quot;new-toggle&quot; onclick=&quot;newBadgeToggle()&quot; role=&quot;switch&quot; aria-label=&quot;recently added badge&quot; aria-checked=&quot;true&quot; tabindex=&quot;0&quot;&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;span id=&quot;new-toggle-label&quot;&gt;on&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;random game button&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;shows the random game card before the other games.&lt;/div&gt;&lt;div class=&quot;vanta-toggle-row&quot;&gt;&lt;div id=&quot;random-toggle&quot; onclick=&quot;randomToggle()&quot; role=&quot;switch&quot; aria-label=&quot;random game button&quot; aria-checked=&quot;true&quot; tabindex=&quot;0&quot;&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;&lt;span id=&quot;random-toggle-label&quot;&gt;on&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;panic key&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;panic key press that key to change tab instantly.&lt;/div&gt;&lt;input type=&quot;url&quot; id=&quot;panic-key-destination&quot; placeholder=&quot;https://www.google.com&quot; value=&quot;https://www.google.com&quot; style=&quot;width:100%;box-sizing:border-box;padding:10px 14px;background:var(--card-bg);border:2px solid var(--border-dim);border-radius:10px;color:#fff;font-family:&#x27;Fredoka&#x27;,sans-serif;font-size:15px;outline:none;&quot;&gt;&lt;div id=&quot;panic-key-display&quot;&gt;&lt;span id=&quot;panic-key-badge&quot;&gt;—&lt;/span&gt;&lt;button id=&quot;panic-key-btn&quot; onclick=&quot;panicKeyListen()&quot;&gt;Set Key&lt;/button&gt;&lt;button id=&quot;panic-key-clear&quot; onclick=&quot;panicKeyClear()&quot;&gt;Clear&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;change page title&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;tab cloak essentially. change page title name&lt;/div&gt;&lt;input type=&quot;text&quot; id=&quot;page-title-input&quot; placeholder=&quot;e.g. Google Classroom&quot; maxlength=&quot;120&quot;&gt;&lt;button id=&quot;page-title-save&quot; onclick=&quot;pageTitleSave()&quot;&gt;Apply Title&lt;/button&gt;&lt;div id=&quot;page-title-feedback&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;open in blank&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;opens site in about blank :3&lt;/div&gt;&lt;button id=&quot;open-about-blank-btn&quot; onclick=&quot;openCurrentPageInBlank()&quot;&gt;Open Page&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;use counting&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;track and display how many times each item has been used. turn off to hide all use counts and stop recording uses.&lt;/div&gt;&lt;div class=&quot;vanta-toggle-row&quot;&gt;&lt;div id=&quot;use-count-toggle&quot; onclick=&quot;useCountingToggle()&quot; role=&quot;switch&quot; aria-checked=&quot;true&quot; tabindex=&quot;0&quot;
  style=&quot;width:60px;height:32px;border-radius:99px;background:var(--card-bg);border:2px solid var(--border-dim);position:relative;cursor:pointer;flex-shrink:0;transition:background 0.35s cubic-bezier(0.4,0,0.2,1),border-color 0.35s cubic-bezier(0.4,0,0.2,1),box-shadow 0.35s cubic-bezier(0.4,0,0.2,1);outline:none;&quot;&gt;&lt;div id=&quot;use-count-thumb&quot;
- style=&quot;position:absolute;top:50%;left:3px;width:22px;height:22px;border-radius:50%;background:#64748b;box-shadow:0 1px 4px rgba(0,0,0,0.5);transform:translateY(-50%);transition:transform 0.35s cubic-bezier(0.34,1.56,0.64,1),background 0.35s,box-shadow 0.35s;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;span id=&quot;use-count-label&quot; style=&quot;font-size:14px;font-weight:600;color:var(--text-dim);transition:color 0.3s;min-width:24px;&quot;&gt;on&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;sort by most useed&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;rank cards by total use count instead of alphabetically. favorites still float to the top.&lt;/div&gt;&lt;div class=&quot;vanta-toggle-row&quot;&gt;&lt;div id=&quot;sort-uses-toggle&quot; onclick=&quot;sortUsesToggle()&quot; role=&quot;switch&quot; aria-checked=&quot;false&quot; tabindex=&quot;0&quot;
+ style=&quot;position:absolute;top:50%;left:3px;width:22px;height:22px;border-radius:50%;background:#64748b;box-shadow:0 1px 4px rgba(0,0,0,0.5);transform:translateY(-50%);transition:transform 0.35s cubic-bezier(0.34,1.56,0.64,1),background 0.35s,box-shadow 0.35s;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;span id=&quot;use-count-label&quot; style=&quot;font-size:14px;font-weight:600;color:var(--text-dim);transition:color 0.3s;min-width:24px;&quot;&gt;on&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;sort by most used&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;rank cards by total use count instead of alphabetically. favorites still float to the top.&lt;/div&gt;&lt;div class=&quot;vanta-toggle-row&quot;&gt;&lt;div id=&quot;sort-uses-toggle&quot; onclick=&quot;sortUsesToggle()&quot; role=&quot;switch&quot; aria-checked=&quot;false&quot; tabindex=&quot;0&quot;
  style=&quot;width:60px;height:32px;border-radius:99px;background:var(--card-bg);border:2px solid var(--border-dim);position:relative;cursor:pointer;flex-shrink:0;transition:background 0.35s cubic-bezier(0.4,0,0.2,1),border-color 0.35s cubic-bezier(0.4,0,0.2,1),box-shadow 0.35s cubic-bezier(0.4,0,0.2,1);outline:none;&quot;&gt;&lt;div id=&quot;sort-uses-thumb&quot;
  style=&quot;position:absolute;top:50%;left:3px;width:22px;height:22px;border-radius:50%;background:#64748b;box-shadow:0 1px 4px rgba(0,0,0,0.5);transform:translateY(-50%);transition:transform 0.35s cubic-bezier(0.34,1.56,0.64,1),background 0.35s,box-shadow 0.35s;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;span id=&quot;sort-uses-label&quot; style=&quot;font-size:14px;font-weight:600;color:var(--text-dim);transition:color 0.3s;min-width:24px;&quot;&gt;off&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class=&quot;settings-section&quot; id=&quot;cdn-section&quot;&gt;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;fallbacks&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;pick which CDN loads your files. if it fails, the next one takes over.&lt;/div&gt;&lt;div id=&quot;cdn-list&quot; style=&quot;display:flex;flex-direction:column;gap:6px;&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;script&gt;
 (function () {
@@ -1470,7 +1470,7 @@ function fetchItems() {
 &lt;/script&gt;
 &lt;/div&gt;&lt;/div&gt;&lt;div id=&quot;bot-panel&quot; aria-hidden=&quot;true&quot; style=&quot;position:fixed;inset:0;z-index:10001;display:flex;flex-direction:column;background:#000;transform:translateY(100%);transition:transform 0.28s cubic-bezier(0.32,0.72,0,1);pointer-events:none;&quot;&gt;&lt;div style=&quot;display:flex;align-items:center;justify-content:space-between;padding:0 20px;height:56px;background:#000;border-bottom:1px solid #1a1a1a;flex-shrink:0;gap:12px;&quot;&gt;&lt;span style=&quot;font-family:&#x27;Fredoka&#x27;,sans-serif;font-size:18px;font-weight:600;color:#fff;&quot;&gt;Bot&lt;/span&gt;&lt;div style=&quot;display:flex;gap:8px;margin-left:auto;&quot;&gt;&lt;button class=&quot;vw-btn&quot; onclick=&quot;panelReload(&#x27;bot&#x27;)&quot; title=&quot;Reload&quot;&gt;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/canvas-cdn-source/mathassignments@main/icons/reload.png&quot; alt=&quot;Reload&quot; onerror=&quot;this.style.display=&#x27;none&#x27;;this.parentNode.dataset.fallback=&#x27;↺&#x27;;this.parentNode.style.fontSize=&#x27;20px&#x27;;this.parentNode.style.color=&#x27;#94a3b8&#x27;;&quot;&gt;&lt;/button&gt;&lt;button class=&quot;vw-btn&quot; onclick=&quot;botClose()&quot; title=&quot;Close&quot;&gt;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/canvas-cdn-source/mathassignments@main/icons/close.png&quot; alt=&quot;Close&quot; onerror=&quot;this.style.display=&#x27;none&#x27;;this.parentNode.textContent=&#x27;✕&#x27;;this.parentNode.style.fontSize=&#x27;18px&#x27;;this.parentNode.style.color=&#x27;#94a3b8&#x27;;&quot;&gt;&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;iframe id=&quot;bot-iframe&quot; src=&quot;about:blank&quot; style=&quot;flex:1;border:none;display:block;&quot; allowfullscreen
  sandbox=&quot;allow-scripts allow-same-origin allow-forms allow-popups allow-modals&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;&lt;div id=&quot;chat-panel&quot; aria-hidden=&quot;true&quot; style=&quot;position:fixed;inset:0;z-index:10001;display:flex;flex-direction:column;background:#000;transform:translateY(100%);transition:transform 0.28s cubic-bezier(0.32,0.72,0,1);pointer-events:none;&quot;&gt;&lt;div style=&quot;display:flex;align-items:center;justify-content:space-between;padding:0 20px;height:56px;background:#000;border-bottom:1px solid #1a1a1a;flex-shrink:0;gap:12px;&quot;&gt;&lt;span style=&quot;font-family:&#x27;Fredoka&#x27;,sans-serif;font-size:18px;font-weight:600;color:#fff;&quot;&gt;Chat&lt;/span&gt;&lt;div style=&quot;display:flex;gap:8px;margin-left:auto;&quot;&gt;&lt;button class=&quot;vw-btn&quot; onclick=&quot;panelReload(&#x27;chat&#x27;)&quot; title=&quot;Reload&quot;&gt;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/canvas-cdn-source/mathassignments@main/icons/reload.png&quot; alt=&quot;Reload&quot; onerror=&quot;this.style.display=&#x27;none&#x27;;this.parentNode.dataset.fallback=&#x27;↺&#x27;;this.parentNode.style.fontSize=&#x27;20px&#x27;;this.parentNode.style.color=&#x27;#94a3b8&#x27;;&quot;&gt;&lt;/button&gt;&lt;button class=&quot;vw-btn&quot; onclick=&quot;chatClose()&quot; title=&quot;Close&quot;&gt;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/canvas-cdn-source/mathassignments@main/icons/close.png&quot; alt=&quot;Close&quot; onerror=&quot;this.style.display=&#x27;none&#x27;;this.parentNode.textContent=&#x27;✕&#x27;;this.parentNode.style.fontSize=&#x27;18px&#x27;;this.parentNode.style.color=&#x27;#94a3b8&#x27;;&quot;&gt;&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;iframe id=&quot;chat-iframe&quot; src=&quot;about:blank&quot; style=&quot;flex:1;border:none;display:block;&quot; allowfullscreen
- sandbox=&quot;allow-scripts allow-same-origin allow-forms allow-popups allow-modals&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;&lt;div id=&quot;cinema-panel&quot; aria-hidden=&quot;true&quot; style=&quot;position:fixed;inset:0;z-index:10001;display:flex;flex-direction:column;background:#000;transform:translateY(100%);transition:transform 0.28s cubic-bezier(0.32,0.72,0,1);pointer-events:none;&quot;&gt;&lt;div style=&quot;display:flex;align-items:center;justify-content:space-between;padding:0 20px;height:56px;background:#000;border-bottom:1px solid #1a1a1a;flex-shrink:0;gap:12px;&quot;&gt;&lt;span style=&quot;font-family:&#x27;Fredoka&#x27;,sans-serif;font-size:18px;font-weight:600;color:#fff;&quot;&gt;Cinema&lt;/span&gt;&lt;div style=&quot;display:flex;gap:8px;margin-left:auto;&quot;&gt;&lt;button class=&quot;vw-btn&quot; onclick=&quot;panelReload(&#x27;cinema&#x27;)&quot; title=&quot;Reload&quot;&gt;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/canvas-cdn-source/mathassignments@main/icons/reload.png&quot; alt=&quot;Reload&quot; onerror=&quot;this.style.display=&#x27;none&#x27;;this.parentNode.dataset.fallback=&#x27;↺&#x27;;this.parentNode.style.fontSize=&#x27;20px&#x27;;this.parentNode.style.color=&#x27;#94a3b8&#x27;;&quot;&gt;&lt;/button&gt;&lt;button class=&quot;vw-btn&quot; onclick=&quot;cinemaClose();if(document.documentElement.classList.contains(&#x27;no-tabs&#x27;))cinemaUnload()&quot; title=&quot;Close&quot;&gt;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/canvas-cdn-source/mathassignments@main/icons/close.png&quot; alt=&quot;Close&quot; onerror=&quot;this.style.display=&#x27;none&#x27;;this.parentNode.textContent=&#x27;✕&#x27;;this.parentNode.style.fontSize=&#x27;18px&#x27;;this.parentNode.style.color=&#x27;#94a3b8&#x27;;&quot;&gt;&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;iframe id=&quot;cinema-iframe&quot; src=&quot;about:blank&quot; style=&quot;flex:1;border:none;display:block;&quot; allow=&quot;fullscreen; autoplay; encrypted-media; picture-in-picture&quot; allowfullscreen
+ sandbox=&quot;allow-scripts allow-same-origin allow-forms allow-popups allow-modals&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;&lt;div id=&quot;cinema-panel&quot; aria-hidden=&quot;true&quot; style=&quot;position:fixed;inset:0;z-index:10001;display:flex;flex-direction:column;background:#000;transform:translateY(100%);transition:transform 0.28s cubic-bezier(0.32,0.72,0,1);pointer-events:none;&quot;&gt;&lt;div style=&quot;display:flex;align-items:center;justify-content:space-between;padding:0 20px;height:56px;background:#000;border-bottom:1px solid #1a1a1a;flex-shrink:0;gap:12px;&quot;&gt;&lt;span style=&quot;font-family:&#x27;Fredoka&#x27;,sans-serif;font-size:18px;font-weight:600;color:#fff;&quot;&gt;Cinema&lt;/span&gt;&lt;div style=&quot;display:flex;gap:8px;margin-left:auto;&quot;&gt;&lt;button class=&quot;vw-btn&quot; onclick=&quot;panelReload(&#x27;cinema&#x27;)&quot; title=&quot;Reload&quot;&gt;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/canvas-cdn-source/mathassignments@main/icons/reload.png&quot; alt=&quot;Reload&quot; onerror=&quot;this.style.display=&#x27;none&#x27;;this.parentNode.dataset.fallback=&#x27;↺&#x27;;this.parentNode.style.fontSize=&#x27;20px&#x27;;this.parentNode.style.color=&#x27;#94a3b8&#x27;;&quot;&gt;&lt;/button&gt;&lt;button class=&quot;vw-btn&quot; onclick=&quot;cinemaClose()&quot; title=&quot;Close&quot;&gt;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/canvas-cdn-source/mathassignments@main/icons/close.png&quot; alt=&quot;Close&quot; onerror=&quot;this.style.display=&#x27;none&#x27;;this.parentNode.textContent=&#x27;✕&#x27;;this.parentNode.style.fontSize=&#x27;18px&#x27;;this.parentNode.style.color=&#x27;#94a3b8&#x27;;&quot;&gt;&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;&lt;iframe id=&quot;cinema-iframe&quot; src=&quot;about:blank&quot; style=&quot;flex:1;border:none;display:block;&quot; allow=&quot;fullscreen; autoplay; encrypted-media; picture-in-picture&quot; allowfullscreen
  sandbox=&quot;allow-scripts allow-same-origin allow-forms allow-popups allow-modals allow-presentation&quot;&gt;&lt;/iframe&gt;&lt;/div&gt;&lt;div id=&quot;partners-panel&quot; aria-hidden=&quot;true&quot; style=&quot;position:fixed;inset:0;z-index:10001;display:flex;flex-direction:column;background:#000;transform:translateY(100%);transition:transform 0.28s cubic-bezier(0.32,0.72,0,1);pointer-events:none;&quot;&gt;&lt;div style=&quot;display:flex;align-items:center;justify-content:space-between;padding:0 20px;height:56px;background:#000;border-bottom:1px solid #1a1a1a;flex-shrink:0;gap:12px;&quot;&gt;&lt;span style=&quot;font-family:&#x27;Fredoka&#x27;,sans-serif;font-size:18px;font-weight:600;color:#fff;&quot;&gt;Partners&lt;/span&gt;&lt;button class=&quot;vw-btn&quot; onclick=&quot;partnersClose()&quot; title=&quot;Close&quot;&gt;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/canvas-cdn-source/mathassignments@main/icons/close.png&quot; alt=&quot;Close&quot; onerror=&quot;this.style.display=&#x27;none&#x27;;this.parentNode.textContent=&#x27;✕&#x27;;this.parentNode.style.fontSize=&#x27;18px&#x27;;this.parentNode.style.color=&#x27;#94a3b8&#x27;;&quot;&gt;&lt;/button&gt;&lt;/div&gt;&lt;div style=&quot;flex:1;overflow-y:auto;&quot;&gt;&lt;div class=&quot;item-grid&quot; id=&quot;partners-grid&quot;&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
 
 &lt;script&gt;
@@ -2421,7 +2421,6 @@ function fetchItems() {
     }
     if (e.key === &#x27;Escape&#x27; &amp;&amp; document.getElementById(&#x27;cinema-panel&#x27;).getAttribute(&#x27;aria-hidden&#x27;) === &#x27;false&#x27;) {
       cinemaClose();
-      if (document.documentElement.classList.contains(&#x27;no-tabs&#x27;)) cinemaUnload();
       return;
     }
     if (listenMode) {
@@ -2508,6 +2507,7 @@ function fetchItems() {
       })
         .then(function (r) { servedFrom = r.url || target; return r.text(); })
         .then(function (html) {
+          if (iframe.dataset.url !== target) return;
           html = window.ghRewrite(html);
           if (!/&lt;base[\s&gt;]/i.test(html)) {
             var base = &#x27;&lt;base href=&quot;&#x27; + servedFrom.replace(/[&quot;&lt;&gt;]/g, &#x27;&#x27;) + &#x27;&quot;&gt;&#x27;;
@@ -2527,6 +2527,7 @@ function fetchItems() {
           iframe.src = blobUrl;
         })
         .catch(function () {
+          if (iframe.dataset.url !== target) return;
           if (iframe._blobUrl) {
             try { URL.revokeObjectURL(iframe._blobUrl); } catch (e) {}
             iframe._blobUrl = null;
@@ -2569,8 +2570,9 @@ function fetchItems() {
     // files on jsDelivr need the same loader as Bot/Chat; other sites are framed
     // directly so they keep their own origin and cannot read this page&#x27;s data
     if (/jsdelivr\.net\/gh\//i.test(url || &#x27;&#x27;)) { panelOpen(&#x27;cinema-panel&#x27;, &#x27;cinema-iframe&#x27;, url); return; }
-    panelOpen(&#x27;cinema-panel&#x27;, &#x27;cinema-iframe&#x27;, &#x27;about:blank&#x27;);
     var frame = document.getElementById(&#x27;cinema-iframe&#x27;);
+    if (url &amp;&amp; frame.dataset.url === url) { panelOpen(&#x27;cinema-panel&#x27;, &#x27;cinema-iframe&#x27;, url); return; }
+    panelOpen(&#x27;cinema-panel&#x27;, &#x27;cinema-iframe&#x27;, &#x27;about:blank&#x27;);
     if (!url || url === &#x27;about:blank&#x27;) {
       frame.srcdoc = &#x27;&lt;body style=&quot;color:#94a3b8;font:18px sans-serif;text-align:center;padding-top:40px&quot;&gt;No cinema site has been set yet.&lt;/body&gt;&#x27;;
       delete frame.dataset.url;
@@ -3938,11 +3940,11 @@ function fetchItems() {
 &lt;/script&gt;
 &lt;script type=&quot;module&quot; src=&quot;https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092&quot; integrity=&quot;sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==&quot; data-cf-beacon=&#x27;{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;9e836a6868a046b8a6c7787ff07c9154&quot;,&quot;r&quot;:1,&quot;spa&quot;:2}&#x27; crossorigin=&quot;anonymous&quot;&gt;&lt;/script&gt;
 &lt;style&gt;
-:is(#tabs-toggle,#sleep-toggle,#ads-toggle,#random-toggle,#new-toggle){width:60px;height:32px;box-sizing:border-box;border-radius:99px;background:var(--card-bg);border:2px solid var(--border-dim);position:relative;cursor:pointer;flex-shrink:0;transition:background .35s,border-color .35s}
-:is(#tabs-toggle,#sleep-toggle,#ads-toggle,#random-toggle,#new-toggle)&gt;div{position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#64748b;transition:transform .35s,background .35s}
-:is(#tabs-toggle,#sleep-toggle,#ads-toggle,#random-toggle,#new-toggle)[aria-checked=&quot;true&quot;]{background:hsl(var(--theme-hue,186),65%,32%);border-color:hsl(var(--theme-hue,186),65%,52%)}
-:is(#tabs-toggle,#sleep-toggle,#ads-toggle,#random-toggle,#new-toggle)[aria-checked=&quot;true&quot;]&gt;div{transform:translateX(28px);background:#fff}
-:is(#tabs-toggle-label,#sleep-toggle-label,#ads-toggle-label,#random-toggle-label,#new-toggle-label){font-size:14px;font-weight:600;color:var(--text-dim);min-width:24px}
+:is(#tabs-toggle,#sleep-toggle,#ads-toggle,#random-toggle,#new-toggle,#small-toggle){width:60px;height:32px;box-sizing:border-box;border-radius:99px;background:var(--card-bg);border:2px solid var(--border-dim);position:relative;cursor:pointer;flex-shrink:0;transition:background .35s,border-color .35s}
+:is(#tabs-toggle,#sleep-toggle,#ads-toggle,#random-toggle,#new-toggle,#small-toggle)&gt;div{position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#64748b;transition:transform .35s,background .35s}
+:is(#tabs-toggle,#sleep-toggle,#ads-toggle,#random-toggle,#new-toggle,#small-toggle)[aria-checked=&quot;true&quot;]{background:hsl(var(--theme-hue,186),65%,32%);border-color:hsl(var(--theme-hue,186),65%,52%)}
+:is(#tabs-toggle,#sleep-toggle,#ads-toggle,#random-toggle,#new-toggle,#small-toggle)[aria-checked=&quot;true&quot;]&gt;div{transform:translateX(28px);background:#fff}
+:is(#tabs-toggle-label,#sleep-toggle-label,#ads-toggle-label,#random-toggle-label,#new-toggle-label,#small-toggle-label){font-size:14px;font-weight:600;color:var(--text-dim);min-width:24px}
 html.no-tabs body{padding-left:0!important}
 html.no-tabs #tabs-side{display:none}
 html.no-tabs #vw-viewer,html.no-tabs #bot-panel,html.no-tabs #chat-panel,html.no-tabs #partners-panel,html.no-tabs #cinema-panel,html.no-tabs #settings-panel{left:0!important}
@@ -4046,8 +4048,24 @@ html.tabs-mini #tabs-side .tab-row:is(:hover,:focus-within) button.tab-close img
   };
   sleepSwitch.onkeydown = function(e){ if (e.key === &#x27;Enter&#x27; || e.key === &#x27; &#x27;) { e.preventDefault(); window.sleepToggle(); } };
   sleepUI();
+  var keepSmall = !!settings().keepTabsSmall, afterSmallChange = function(){};
+  var smallSwitch = document.getElementById(&#x27;small-toggle&#x27;);
+  function smallUI(){ smallSwitch.setAttribute(&#x27;aria-checked&#x27;, String(keepSmall)); document.getElementById(&#x27;small-toggle-label&#x27;).textContent = keepSmall ? &#x27;on&#x27; : &#x27;off&#x27;; }
+  window.smallToggle = function(){
+    keepSmall = !keepSmall;
+    var s = settings(); s.keepTabsSmall = keepSmall;
+    try { localStorage.setItem(&#x27;mt_settings&#x27;, JSON.stringify(s)); } catch(e) {}
+    smallUI(); afterSmallChange();
+  };
+  smallSwitch.onkeydown = function(e){ if (e.key === &#x27;Enter&#x27; || e.key === &#x27; &#x27;) { e.preventDefault(); window.smallToggle(); } };
+  smallUI();
   // with tabs disabled, leave the original single-game viewer untouched
-  if (off) { document.documentElement.classList.add(&#x27;no-tabs&#x27;); return; }
+  if (off) {
+    document.documentElement.classList.add(&#x27;no-tabs&#x27;);
+    var hideCinema = window.cinemaClose;
+    window.cinemaClose = function(){ hideCinema(); window.cinemaUnload(); };
+    return;
+  }
 
   var open = window.vwOpen, close = window.vwClose;
   var viewer = document.getElementById(&#x27;vw-viewer&#x27;), area = document.getElementById(&#x27;vw-view-area&#x27;);
@@ -4072,7 +4090,12 @@ html.tabs-mini #tabs-side .tab-row:is(:hover,:focus-within) button.tab-close img
     setMini(s.tabsMini);
     try { localStorage.setItem(&#x27;mt_settings&#x27;, JSON.stringify(s)); } catch(e) {}
   };
-  setMini(settings().tabsMini !== false);
+  // locking leaves the saved tabsMini choice alone, so turning it off restores it
+  afterSmallChange = function(){
+    miniButton.hidden = keepSmall;
+    setMini(keepSmall || settings().tabsMini !== false);
+  };
+  afterSmallChange();
   document.getElementById(&#x27;vw-iframe&#x27;).remove();
 
   function el(tag, cls, text){ var e = document.createElement(tag); e.className = cls; if (text) e.textContent = text; return e; }
@@ -4221,7 +4244,7 @@ html.tabs-mini #tabs-side .tab-row:is(:hover,:focus-within) button.tab-close img
   }
   function removeTab(t){
     var i = tabs.indexOf(t); if (i &lt; 0) return;
-    if (t.panel) { if (panel === t) hidePanel(); if (t.panel === &#x27;cinema&#x27;) cinemaUnload(); tabs.splice(i, 1); render(); return; }
+    if (t.panel) { if (panel === t) hidePanel(); if (t.panel === &#x27;cinema&#x27;) window.cinemaUnload(); tabs.splice(i, 1); render(); return; }
     var wasCurrent = t === current, wasShown = viewer.classList.contains(&#x27;open&#x27;);
     if (wasCurrent) { close(); current = null; }   // also dismisses a pending math question
     t.frame.remove(); tabs.splice(i, 1);
@@ -4274,10 +4297,10 @@ html.tabs-mini #tabs-side .tab-row:is(:hover,:focus-within) button.tab-close img
     var existing = tabs.filter(function(t){ return !t.closing &amp;&amp; t.title === title; })[0];
     if (existing) { show(existing); return; }
     var name = { Bot: &#x27;bot&#x27;, Chat: &#x27;chat&#x27;, Cinema: &#x27;cinema&#x27;, Partners: &#x27;partners&#x27;, Settings: &#x27;settings&#x27; }[title];
-    if (name) tabs.push({ title: title, panel: name, url: b.href });
-    else tabs.push(noteTab(title, b.href));
-    if (name &amp;&amp; name !== &#x27;partners&#x27;) show(tabs[tabs.length - 1]);
-    else render();
+    var t = name ? { title: title, panel: name, url: b.href } : noteTab(title, b.href);
+    tabs.push(t);
+    render();   // list the tab even if a pending math question keeps it from opening
+    show(t);
   }, true);
   // live reordering: drag with a mouse, or press and hold on touch screens
   var dragged = false;
@@ -4364,7 +4387,7 @@ html.tabs-mini #tabs-side .tab-row:is(:hover,:focus-within) button.tab-close img
     setTimeout(function(){
       if (doomed.indexOf(current) &gt;= 0) { close(); current = null; }
       if (doomed.indexOf(panel) &gt;= 0) hidePanel();
-      doomed.forEach(function(t){ if (t.frame) t.frame.remove(); if (t.panel === &#x27;cinema&#x27;) cinemaUnload(); });
+      doomed.forEach(function(t){ if (t.frame) t.frame.remove(); });
       tabs = tabs.filter(function(t){ return doomed.indexOf(t) &lt; 0; });
       render();
     }, CLOSE_MS);
@@ -4544,6 +4567,88 @@ html.fs-fill #vw-fs-exit{display:block}
   apply();
 })();
 &lt;/script&gt;
+&lt;style&gt;
+html.has-custom-bg #css-fog{display:none!important}
+#settings-body .extra-button{padding:10px 14px;background:var(--card-bg);border:2px solid var(--border-dim);border-radius:10px;color:#fff;font:600 15px &#x27;Fredoka&#x27;,sans-serif;cursor:pointer;text-align:center}
+#settings-body .extra-button:hover,#settings-body .extra-button:focus-within{border-color:var(--border-hover)}
+#bg-file,#import-file{position:absolute;opacity:0;width:1px;height:1px}
+&lt;/style&gt;
+&lt;script&gt;
+(function(){
+  var BG = &#x27;mt_background&#x27;, body = document.getElementById(&#x27;settings-body&#x27;);
+  function section(title, desc, controls){
+    var s = document.createElement(&#x27;div&#x27;); s.className = &#x27;settings-section&#x27;;
+    s.innerHTML = &#x27;&lt;div class=&quot;settings-row&quot;&gt;&lt;div class=&quot;settings-row-title&quot;&gt;&#x27; + title + &#x27;&lt;/div&gt;&lt;div class=&quot;settings-row-desc&quot;&gt;&#x27; + desc + &#x27;&lt;/div&gt;&#x27; + controls + &#x27;&lt;/div&gt;&#x27;;
+    body.appendChild(s); return s;
+  }
+  var bg = section(&#x27;custom background&#x27;, &#x27;use your own picture as the home page background. it is saved only in this browser.&#x27;,
+    &#x27;&lt;label class=&quot;extra-button&quot;&gt;choose image&lt;input type=&quot;file&quot; id=&quot;bg-file&quot; accept=&quot;image/*&quot;&gt;&lt;/label&gt;&lt;button type=&quot;button&quot; class=&quot;extra-button&quot; id=&quot;bg-remove&quot; hidden&gt;remove background&lt;/button&gt;&lt;div id=&quot;bg-status&quot; role=&quot;status&quot;&gt;&lt;/div&gt;&#x27;);
+  // sit with the other appearance settings, above the tab settings
+  body.insertBefore(bg, document.getElementById(&#x27;tabs-toggle&#x27;).closest(&#x27;.settings-section&#x27;));
+  var io = section(&#x27;export / import settings&#x27;, &#x27;save your settings, theme, background and favorites to a file, or load them from one. importing replaces what you have now.&#x27;,
+    &#x27;&lt;button type=&quot;button&quot; class=&quot;extra-button&quot; id=&quot;export-settings&quot;&gt;export settings&lt;/button&gt;&lt;label class=&quot;extra-button&quot;&gt;import data&lt;input type=&quot;file&quot; id=&quot;import-file&quot; accept=&quot;.json,application/json&quot;&gt;&lt;/label&gt;&lt;div id=&quot;import-status&quot; role=&quot;status&quot;&gt;&lt;/div&gt;&#x27;);
+  body.insertBefore(io, bg);
+  var file = document.getElementById(&#x27;bg-file&#x27;), remove = document.getElementById(&#x27;bg-remove&#x27;), status = document.getElementById(&#x27;bg-status&#x27;);
+  function read(key){ try { return localStorage.getItem(key); } catch(e) { return null; } }
+  function apply(data){
+    document.documentElement.classList.toggle(&#x27;has-custom-bg&#x27;, !!data);
+    document.body.style.background = data ? &#x27;url(&quot;&#x27; + data + &#x27;&quot;) center/cover fixed&#x27; : &#x27;&#x27;;
+    remove.hidden = !data;
+  }
+  file.onchange = function(){
+    var f = file.files[0]; if (!f) return;
+    var img = new Image(), src = URL.createObjectURL(f);
+    status.textContent = &#x27;&#x27;;
+    img.onload = function(){
+      // shrink large pictures so they fit in browser storage
+      var scale = Math.min(1, 1920 / Math.max(img.width, img.height));
+      var c = document.createElement(&#x27;canvas&#x27;);
+      c.width = Math.round(img.width * scale); c.height = Math.round(img.height * scale);
+      c.getContext(&#x27;2d&#x27;).drawImage(img, 0, 0, c.width, c.height);
+      var data = c.toDataURL(&#x27;image/jpeg&#x27;, 0.85);
+      URL.revokeObjectURL(src); apply(data);
+      try { localStorage.setItem(BG, data); } catch(e) { status.textContent = &#x27;Not enough storage to save this image. It will be gone after a reload.&#x27;; }
+    };
+    img.onerror = function(){ URL.revokeObjectURL(src); status.textContent = &#x27;That file could not be opened. Try a JPG or PNG.&#x27;; };
+    img.src = src; file.value = &#x27;&#x27;;
+  };
+  remove.onclick = function(){ try { localStorage.removeItem(BG); } catch(e) {} apply(null); status.textContent = &#x27;&#x27;; };
+  document.getElementById(&#x27;export-settings&#x27;).onclick = function(){
+    function parse(key, empty){ try { return JSON.parse(read(key)) || empty; } catch(e) { return empty; } }
+    var data = { version: 1, settings: parse(&#x27;mt_settings&#x27;, {}), favorites: parse(&#x27;mt_favourites&#x27;, []), background: read(BG) };
+    var a = document.createElement(&#x27;a&#x27;);
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: &#x27;application/json&#x27; }));
+    a.download = &#x27;site-settings.json&#x27;;
+    a.target = &#x27;_blank&#x27;;   // keeps the page&#x27;s link handler from opening it in the viewer
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); }, 1000);
+  };
+  var importFile = document.getElementById(&#x27;import-file&#x27;), importStatus = document.getElementById(&#x27;import-status&#x27;);
+  importFile.onchange = function(){
+    var f = importFile.files[0]; if (!f) return;
+    importFile.value = &#x27;&#x27;;
+    importStatus.textContent = &#x27;&#x27;;
+    var reader = new FileReader();
+    reader.onerror = function(){ importStatus.textContent = &#x27;That file could not be read.&#x27;; };
+    reader.onload = function(){
+      var data; try { data = JSON.parse(reader.result); } catch(e) {}
+      if (!data || data.version !== 1 || !data.settings || typeof data.settings !== &#x27;object&#x27; || !Array.isArray(data.favorites)) {
+        importStatus.textContent = &#x27;That is not a settings file exported from this site.&#x27;; return;
+      }
+      try {
+        // the background is the big one, so save it first: if it does not fit, nothing changes
+        if (typeof data.background === &#x27;string&#x27; &amp;&amp; /^data:image\/[a-z]+;base64,[A-Za-z0-9+\/=]+$/.test(data.background)) localStorage.setItem(BG, data.background);
+        else localStorage.removeItem(BG);
+        localStorage.setItem(&#x27;mt_settings&#x27;, JSON.stringify(data.settings));
+        localStorage.setItem(&#x27;mt_favourites&#x27;, JSON.stringify(data.favorites));
+      } catch(e) { importStatus.textContent = &#x27;Could not save the imported data. Browser storage may be full or blocked.&#x27;; return; }
+      location.reload();
+    };
+    reader.readAsText(f);
+  };
+  apply(read(BG));
+})();
+&lt;/script&gt;
 &lt;/body&gt;&lt;/html&gt;" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-modals allow-downloads allow-pointer-lock" allow="pointer-lock; fullscreen" loading="eager" allowfullscreen></iframe>
         <script>
             (function() {
@@ -4592,5 +4697,6 @@ html.fs-fill #vw-fs-exit{display:block}
         <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"9e836a6868a046b8a6c7787ff07c9154","r":1,"spa":2}' crossorigin="anonymous"></script>
         <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"9e836a6868a046b8a6c7787ff07c9154","r":1,"spa":2}' crossorigin="anonymous"></script>
     <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"9e836a6868a046b8a6c7787ff07c9154","r":1,"spa":2}' crossorigin="anonymous"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"9e836a6868a046b8a6c7787ff07c9154","r":1,"spa":2}' crossorigin="anonymous"></script>
 </body>
 </html>
